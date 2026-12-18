@@ -1,8 +1,8 @@
 {
   "external": "online",
-  "last_success": "2026-12-18T14:45:20.965619+00:00",
+  "last_success": "2026-12-18T15:45:21.021229+00:00",
   "checks": {
-    "https://www.bbc.com": "ok",
+    "https://www.bbc.com": "fail",
     "https://www.cloudflare.com": "ok"
   }
 }
